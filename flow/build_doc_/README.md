@@ -26,6 +26,6 @@ Over 2,346 files (written by `docflow export`).
 | role_check | `core:section_missing` | warning | 32 | 1.4% | 32 |
 | role_check | `core:page_number` | warning | 13 | 0.6% | 21 |
 | block_check | `core:table_review` | info | 713 | 30.4% | 1,190 |
-| block_check | `core:block_unfinished` | info | 489 | 20.8% | 1,096 |
+| block_check | `core:block_unfinished` | info | 488 | 20.8% | 1,095 |
 | block_check | `core:lines_run_together` | info | 45 | 1.9% | 54 |
 <!-- /issues -->
