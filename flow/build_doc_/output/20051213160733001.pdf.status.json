@@ -3,15 +3,25 @@
   "file_id": "f_19705dfdcd6f5524",
   "source": {
     "path": "input/pdfs/1999-06/20051213160733001.pdf",
-    "sha256": "19705dfdcd6f552470551d29a9acfbd4c8af11bc577c812d35231b8151994213"
+    "sha256": "19705dfdcd6f552470551d29a9acfbd4c8af11bc577c812d35231b8151994213",
+    "record_hash": "72b43a470831a18f"
   },
   "state": {
-    "last_revision": 1,
+    "last_revision": 4,
+    "edits_file": "20051213160733001.pdf.edits.yml",
+    "edits_hash": "",
+    "steps": {
+      "page_ocr": {
+        "status": "waiting",
+        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahfin/flow/build_doc_/batches/deferred.jsonl)",
+        "at": "2026-12-08T09:32:52.334286+00:00"
+      }
+    },
     "steps_seen": {
       "import": "19705dfdcd6f552470551d29a9acfbd4c8af11bc577c812d35231b8151994213 19705dfdcd6f552470551d29a9acfbd4c8af11bc577c812d35231b8151994213 1",
-      "text": "- - 1",
-      "text_kind": "- - 1",
-      "page_ocr": "- - 0",
+      "text": "5b125b734bfdc6c6 6e0b6f2f5d2baedb 1",
+      "text_kind": "0b8caddf9ffebcc9 2ec44e1fb3934336 1",
+      "page_ocr": "- - 1",
       "ocr_doubt": "- - 1",
       "budget_ocr": "- - 1",
       "gcv_page": "- - 0",
@@ -33,19 +43,40 @@
       "tables_report": "- - 1"
     }
   },
-  "status": "done",
+  "status": "waiting",
   "issues": {
-    "total": 0,
-    "by_code": {}
+    "total": 2,
+    "by_code": {
+      "core:text_left": {
+        "severity": "info",
+        "count": 2,
+        "step": "text"
+      }
+    }
   },
-  "versions": {},
-  "pages": 0,
-  "image_pages": 0,
+  "versions": {
+    "text": {
+      "task": "pdf_words",
+      "version": "1",
+      "config_hash": "497851928305ad7c"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    }
+  },
+  "pages": 2,
+  "image_pages": 2,
   "output": {
     "path": "output/20051213160733001.pdf.govdoc.json.zst",
-    "sha256": "a7668b15e7f129028d76a629cc84ea9f215dc48c4770b277a21fbc389da49d40",
-    "size": 398,
-    "revision": 1
+    "sha256": "e1853f8eb75c3820440276dba99ad6416ce95752a5afa45658cb42c830ad78fd",
+    "size": 1274,
+    "revision": 4
   },
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "problem": {
+    "step": "page_ocr",
+    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahfin/flow/build_doc_/batches/deferred.jsonl)"
+  }
 }

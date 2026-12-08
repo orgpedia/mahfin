@@ -3,15 +3,25 @@
   "file_id": "f_0ed1876f774b29ac",
   "source": {
     "path": "input/pdfs/2013-07/201307221521462705.pdf",
-    "sha256": "0ed1876f774b29ac276f36cd692a4a54c71f4f7e82369a270bc99eb33f36925f"
+    "sha256": "0ed1876f774b29ac276f36cd692a4a54c71f4f7e82369a270bc99eb33f36925f",
+    "record_hash": "d4f65f6ff97a0abe"
   },
   "state": {
-    "last_revision": 1,
+    "last_revision": 4,
+    "edits_file": "201307221521462705.pdf.edits.yml",
+    "edits_hash": "",
+    "steps": {
+      "page_ocr": {
+        "status": "waiting",
+        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahfin/flow/build_doc_/batches/deferred.jsonl)",
+        "at": "2026-12-08T09:23:44.934103+00:00"
+      }
+    },
     "steps_seen": {
       "import": "0ed1876f774b29ac276f36cd692a4a54c71f4f7e82369a270bc99eb33f36925f 0ed1876f774b29ac276f36cd692a4a54c71f4f7e82369a270bc99eb33f36925f 1",
-      "text": "- - 1",
-      "text_kind": "- - 1",
-      "page_ocr": "- - 0",
+      "text": "aaa1feed0b808224 cbe8affa6045bef4 1",
+      "text_kind": "532894b1b625ed38 3653b12bda150430 1",
+      "page_ocr": "- - 1",
       "ocr_doubt": "- - 1",
       "budget_ocr": "- - 1",
       "gcv_page": "- - 0",
@@ -33,19 +43,45 @@
       "tables_report": "- - 1"
     }
   },
-  "status": "done",
+  "status": "waiting",
   "issues": {
-    "total": 0,
-    "by_code": {}
+    "total": 10,
+    "by_code": {
+      "core:text_broken_reph": {
+        "severity": "warning",
+        "count": 5,
+        "step": "text"
+      },
+      "core:text_left": {
+        "severity": "info",
+        "count": 5,
+        "step": "text"
+      }
+    }
   },
-  "versions": {},
-  "pages": 0,
-  "image_pages": 0,
+  "versions": {
+    "text": {
+      "task": "pdf_words",
+      "version": "1",
+      "config_hash": "497851928305ad7c"
+    },
+    "text_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    }
+  },
+  "pages": 6,
+  "image_pages": 5,
   "output": {
     "path": "output/201307221521462705.pdf.govdoc.json.zst",
-    "sha256": "0877ed23f6108201f67f8925f5988d4c1866963ad17e1ae0e4565504ad54f84c",
-    "size": 400,
-    "revision": 1
+    "sha256": "7b8fda6c4e2d098590b8c5a2f95a8ca981f7f984d6375bc27e75edd7429ee818",
+    "size": 3604,
+    "revision": 4
   },
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "problem": {
+    "step": "page_ocr",
+    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahfin/flow/build_doc_/batches/deferred.jsonl)"
+  }
 }
