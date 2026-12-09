@@ -7,50 +7,74 @@
     "record_hash": "d38532c2f1a98a8a"
   },
   "state": {
-    "last_revision": 4,
+    "last_revision": 20,
     "edits_file": "20090306162121001.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "page_ocr": {
-        "status": "waiting",
-        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahfin/flow/build_doc_/batches/deferred.jsonl)",
-        "at": "2026-12-08T09:30:24.777918+00:00"
-      }
-    },
+    "steps": {},
     "steps_seen": {
       "import": "16c14e94b530207fd89d9813120d1d2d8c5be470e41281548612b3e5b62d9448 16c14e94b530207fd89d9813120d1d2d8c5be470e41281548612b3e5b62d9448 1",
       "text": "cdfd7ac047e01d6e cbaaaf35bbc8d919 1",
       "text_kind": "4170588eab938d1d 9808a1ac66c18116 1",
-      "page_ocr": "- - 1",
-      "ocr_doubt": "- - 1",
-      "budget_ocr": "- - 1",
+      "page_ocr": "2b02319c6081de9b 26cb9c85ab1360f1 1",
+      "ocr_doubt": "5fb0277700d21546 a38f0edfc0042db7 1",
+      "budget_ocr": "21ba380f48e81332 35942dcc80abe0bb 1",
       "gcv_page": "- - 0",
-      "words": "- - 1",
-      "text_check": "- - 1",
-      "shapes": "- - 1",
-      "lines": "- - 1",
-      "layout": "- - 1",
-      "tables": "- - 1",
-      "table_check": "- - 1",
-      "split": "- - 1",
-      "roles": "- - 1",
-      "lists": "- - 1",
-      "role_check": "- - 1",
-      "block_check": "- - 1",
-      "values": "- - 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "words": "3cd2304cc824619a be2f5005a6cde544 1",
+      "text_check": "202151bd2e21b6ab 394c4d25cc1de25e 1",
+      "shapes": "0e595908ff28d131 447aaa3e27a0a13b 1",
+      "lines": "aa3e1452fe09a2b3 eebac494d69fa902 1",
+      "layout": "0ba1f6313bb83ee2 334981d0c0e35531 1",
+      "tables": "c7dc9dd5e8e926a2 3a345f867698e618 1",
+      "table_check": "d16b5e9dfbafdfcd b35f5048163a283d 1",
+      "split": "73ce2298fa9aa566 ec9fc97fa32bd6ba 1",
+      "roles": "0dc9b18e9ec142c2 9551cf4389aefe4a 1",
+      "lists": "e530056ca3204b95 a522686eb8440d3c 1",
+      "role_check": "94088a2fa8e9b3fb a45ff24605e3ae74 1",
+      "block_check": "3cec8bf7804b7dc7 b753c26442786f3a 1",
+      "values": "326667e0fe73153f 4c78f59646af1563 1",
+      "issues_report": "64b7824e8f8074e0 - 1",
+      "repeats_report": "cbb35d2dcede4f52 - 1",
+      "tables_report": "e255cd3cff2f4277 - 1"
     }
   },
-  "status": "waiting",
+  "status": "done",
   "issues": {
-    "total": 3,
+    "total": 17,
     "by_code": {
+      "core:block_unfinished": {
+        "severity": "info",
+        "count": 9,
+        "step": "block_check"
+      },
+      "core:marker_sequence": {
+        "severity": "warning",
+        "count": 1,
+        "step": "role_check"
+      },
+      "core:role_missing": {
+        "severity": "warning",
+        "count": 1,
+        "step": "role_check"
+      },
+      "core:section_inferred": {
+        "severity": "info",
+        "count": 1,
+        "step": "role_check"
+      },
+      "core:table_review": {
+        "severity": "info",
+        "count": 1,
+        "step": "block_check"
+      },
       "core:text_left": {
         "severity": "info",
         "count": 3,
         "step": "text"
+      },
+      "core:text_suspect": {
+        "severity": "info",
+        "count": 1,
+        "step": "text_check"
       }
     }
   },
@@ -64,19 +88,96 @@
       "task": "text_layer_kind",
       "version": "1",
       "config_hash": "7270d04f1d999b93"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
+    },
+    "ocr_doubt": {
+      "task": "ocr_agreement",
+      "version": "1",
+      "config_hash": "bafa54be4d21df5e"
+    },
+    "budget_ocr": {
+      "task": "budget_tagger",
+      "version": "1",
+      "config_hash": "3feeda465e823c2e"
+    },
+    "words": {
+      "task": "pick",
+      "version": "1",
+      "config_hash": "9b85476aebb911e4"
+    },
+    "text_check": {
+      "task": "deva_check",
+      "version": "2",
+      "config_hash": "9a1b77773d6e120b"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
+    },
+    "lines": {
+      "task": "ruled_lines",
+      "version": "1",
+      "config_hash": "8e98afcc6ccfb907"
+    },
+    "layout": {
+      "task": "pdftable_finder",
+      "version": "4",
+      "config_hash": "340226968acbc351"
+    },
+    "tables": {
+      "task": "pdftable_cells",
+      "version": "4",
+      "config_hash": "45d4351484c281d2"
+    },
+    "table_check": {
+      "task": "ruled_table_check",
+      "version": "1",
+      "config_hash": "77b024489bab893f"
+    },
+    "split": {
+      "task": "section_splitter",
+      "version": "2",
+      "config_hash": "74c13122b03cd09f"
+    },
+    "roles": {
+      "task": "pattern_tagger",
+      "version": "1",
+      "config_hash": "562cdf80dc6c5f4c"
+    },
+    "lists": {
+      "task": "list_finder",
+      "version": "2",
+      "config_hash": "ca8c008a37ab79e8"
+    },
+    "role_check": {
+      "task": "pattern_check",
+      "version": "1",
+      "config_hash": "13dc2becc37c4f9c"
+    },
+    "block_check": {
+      "task": "block_check",
+      "version": "1",
+      "config_hash": "d7547d9eb4bde633"
+    },
+    "values": {
+      "task": "value_tagger",
+      "version": "1",
+      "config_hash": "a4cacb04eb078be5"
     }
   },
   "pages": 3,
   "image_pages": 3,
   "output": {
-    "path": "output/20090306162121001.pdf.govdoc.json.zst",
-    "sha256": "09d2154799366bda4e41c274d587e3ecf2096e5cd0eb27994ab75f3b616aad78",
-    "size": 1235,
-    "revision": 4
+    "path": "../../export/build_doc_/20090306162121001.pdf.govdoc.json.zst",
+    "sha256": "9bef270bdf6c5518164c3214e9b8d96a2374e291e327b1b82ac71ed58869e3f1",
+    "size": 34159,
+    "revision": 20
   },
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "problem": {
-    "step": "page_ocr",
-    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahfin/flow/build_doc_/batches/deferred.jsonl)"
-  }
+  "fingerprint": "9c067f88a225c4b3"
 }
